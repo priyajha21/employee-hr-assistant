@@ -1,0 +1,5 @@
+
+streamlit
+mcp[cli]<2
+pytest
+pytest-cov

@@ -1,0 +1,29 @@
+
+{
+    "casual_leave": {
+        "title": "Casual Leave Policy",
+        "description": "Employees are entitled to 12 casual leaves per year.",
+        "rules": [
+            "Casual leaves can be used for personal matters.",
+            "Employees should apply in advance whenever possible.",
+            "Unused casual leaves cannot be carried forward."
+        ]
+    },
+    "sick_leave": {
+        "title": "Sick Leave Policy",
+        "description": "Employees are entitled to 10 sick leaves per year.",
+        "rules": [
+            "Sick leaves can be used when an employee is unwell.",
+            "A medical certificate may be required for extended absence.",
+            "Employees should inform their manager about unexpected absence."
+        ]
+    },
+    "maternity_leave": {
+        "title": "Maternity Leave Policy",
+        "description": "Eligible employees may receive maternity leave according to applicable company policy and law.",
+        "rules": [
+            "Eligibility requirements apply.",
+            "Employees should contact HR for documentation requirements."
+        ]
+    }
+}
